@@ -218,14 +218,6 @@ App/
 - Empty or invalid rows are filtered out during processing
 - All visualizations are interactive and exportable
 
-## 📄 License
-
-This project is for internal use by Joko.
-
-## 👤 Support
-
-For issues or questions, please contact the development team.
-
 ---
 
 **Version**: 1.0  
